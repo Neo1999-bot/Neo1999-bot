@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Neo Marothi 👋
 
-<!--
-**Neo1999-bot/Neo1999-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ICT Student at Ekurhuleni TVET College
 
-Here are some ideas to get you started:
+💼 Founder of HireFlex
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤖 AI Enthusiast | Prompt Engineer | Aspiring IT Professional
+
+🌐 Passionate about Technology, Networking, Cybersecurity, AI, and Career Development.
+
+## Current Focus
+
+* Artificial Intelligence
+* IT Support
+* Networking (CCNA)
+* Cybersecurity Fundamentals
+* Web Development
+* Career Technology Solutions
+
+## Featured Projects
+
+🚀 Neo HireFlex Hub
+
+🌐 Professional Portfolio Website
+
+🔐 Ethical Hacking Labs
+
+📡 CCNA Networking Labs
+
+## Contact
+
+📧 [neomarothi.nfm@gmail.com](mailto:neomarothi.nfm@gmail.com)
+
+💼 LinkedIn: [www.linkedin.com/in/neo-marothi-69559b3a3](http://www.linkedin.com/in/neo-marothi-69559b3a3)
+
