@@ -8,6 +8,7 @@ This project demonstrates a practical inventory reconciliation workflow using fi
 A warehouse team has exported a stock-on-hand report from its inventory system and completed a physical count. The administrator must reconcile the two files, flag differences, calculate stock value exposure, and summarise discrepancies by category and location.
 
 ## Files
+- `Stock_Reconciliation_Portfolio.xlsx` — completed 10-sheet Excel workbook with reconciliation formulas, validation, and summaries.
 - `data/system_stock.csv` — raw inventory-system quantities, unit costs and product/category details.
 - `data/physical_count.csv` — raw physical count results by SKU and warehouse bin.
 - `docs/excel_build_guide.md` — workbook layout, XLOOKUP formulas, variance checks and PivotTable setup.
