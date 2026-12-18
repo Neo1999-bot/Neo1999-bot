@@ -1,0 +1,13 @@
+SKU,PhysicalQty,CountDate,CountedBy,CountNotes
+SKU-1001,118,2026-12-16,Counter-A,Two units not located during count
+SKU-1002,150,2026-12-16,Counter-A,Count matches system
+SKU-1003,205,2026-12-16,Counter-B,Five extra units found; check unposted receipt
+SKU-1004,88,2026-12-16,Counter-B,Two damaged packs may be excluded from system
+SKU-1005,35,2026-12-16,Counter-C,Count matches system
+SKU-1006,46,2026-12-16,Counter-A,Two units short; review picking/transfer records
+SKU-1007,27,2026-12-16,Counter-D,One extra unit; check return or receipt
+SKU-1008,39,2026-12-16,Counter-D,One unit short; inspect dispatch history
+SKU-1009,20,2026-12-16,Counter-E,Two units short; high-value discrepancy
+SKU-1010,32,2026-12-16,Counter-E,Two extra units; check receiving and bin accuracy
+SKU-1011,75,2026-12-16,Counter-F,Count matches system
+SKU-1012,58,2026-12-16,Counter-F,Two units short; review damage/dispatch records
